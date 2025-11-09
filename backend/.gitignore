@@ -1,0 +1,32 @@
+# Node dependencies
+node_modules
+
+# Environment variables
+.env
+
+# Uploaded files
+uploads/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+# ignore node modules and builds
+node_modules/
+dist/
+.vite/
+uploads/
+
+# ignore environment files
+.env
+.env.local
+
+# system / editor junk
+.DS_Store
+Thumbs.db
+.vscode
+.idea
